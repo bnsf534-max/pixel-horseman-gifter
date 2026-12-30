@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Headless Horseman - Roblox</title>
+    <meta name="description" content="Customize your avatar with the Headless Horseman and millions of other items. Mix &amp; match this bundle with other items to create an avatar that is uniquely yours!">
+    <meta property="og:title" content="Headless Horseman - Roblox">
+    <meta property="og:description" content="Headless Horseman bundle item details on Roblox Marketplace.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" href="fonts/BuilderSans-Regular-400.otf" as="font" type="font/otf" crossorigin="">
+    <link rel="preload" href="fonts/BuilderSans-Bold-700.otf" as="font" type="font/otf" crossorigin="">
+    <style>*{-webkit-user-select:none;user-select:none}input,textarea{-webkit-user-select:text;user-select:text}</style>
+    <script type="module" crossorigin="" src="assets/index-DaYkJwQL.js"></script>
+    <link rel="stylesheet" crossorigin="" href="assets/index-CGuFuRZL.css">
+  </head>
+  <body oncontextmenu="return false;" ondragstart="return false;">
+    <div id="root"></div>
+  
+
+
+</body></html>
